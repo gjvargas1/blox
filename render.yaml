@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Variaveis locais
+.env
+.env.*
+
+# Saidas de teste
+resultado.xml
+playwright-report/
+test-results/
+failure-screenshot.png
